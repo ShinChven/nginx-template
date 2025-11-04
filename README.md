@@ -11,6 +11,24 @@ You can run it directly with Python in this repo:
 
 This project uses `pyproject.toml` for metadata and a console script entry.
 
+## Installation
+
+Install directly from GitHub using pip:
+
+```
+pip install git+https://github.com/ShinChven/nginx-template.git
+```
+
+After installation, the CLI is available as `nginx-template`.
+
+### Upgrade
+
+To upgrade to the latest version from GitHub:
+
+```
+pip install --upgrade --no-cache-dir git+https://github.com/ShinChven/nginx-template.git
+```
+
 ## Usage
 
 - Append to a file (default):
