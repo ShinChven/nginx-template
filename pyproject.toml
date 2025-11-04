@@ -9,14 +9,16 @@ description = "Generate nginx configuration files from simple templates."
 readme = "README.md"
 requires-python = ">=3.8"
 authors = [
-  { name = "nginx-templates maintainers" }
+  { name = "ShinChven", email = "shinchven@gmail.com" }
 ]
 license = { text = "Proprietary" }
 dependencies = []
+
+[project.urls]
+Repository = "https://github.com/ShinChven/nginx-template.git"
 
 [project.scripts]
 nginx-template = "nginx_templates.cli:main"
 
 [tool.setuptools.packages.find]
 include = ["nginx_templates*"]
-
