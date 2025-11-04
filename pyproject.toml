@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "nginx-templates"
+version = "0.1.0"
+description = "Generate nginx configuration files from simple templates."
+readme = "README.md"
+requires-python = ">=3.8"
+authors = [
+  { name = "nginx-templates maintainers" }
+]
+license = { text = "Proprietary" }
+dependencies = []
+
+[project.scripts]
+nginx-template = "nginx_templates.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["nginx_templates*"]
+
